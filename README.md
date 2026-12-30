@@ -136,9 +136,6 @@ Frontend URL: `http://localhost:5173`
 - Never claim throughput, latency, or reliability figures without reproducible measurements.
 - Document trade-offs and design decisions in `docs/`.
 
-## Roadmap
-
-See [`docs/ROADMAP.md`](docs/ROADMAP.md) for milestones and acceptance criteria.
 
 ## Portfolio note
 
